@@ -3,6 +3,7 @@
 ## Overview
 Proven POC methodology (8-12 weeks, $250k-$500k) to demonstrate value quickly.
 
+
 ## Key Assets
 - **Graphs**: [yield_improvement.png](assets/graphs/yield_improvement.png)
 - **Simulations**: [quantum_2d.gif](assets/simulations/quantum_2d.gif)
